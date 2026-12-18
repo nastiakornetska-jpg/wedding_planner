@@ -1,0 +1,17 @@
+{
+  "name": "wedding-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Веб-орієнтована інформаційна система для планування та організації весільних заходів",
+  "workspaces": ["server", "client"],
+  "engines": { "node": ">=22.22" },
+  "scripts": {
+    "db:setup": "npm run db:setup -w server",
+    "db:reset": "npm run db:reset -w server",
+    "build": "npm run build -w client",
+    "start": "npm start -w server",
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "test": "npm test -w server"
+  }
+}
